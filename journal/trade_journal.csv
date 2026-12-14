@@ -1,0 +1,4 @@
+datum,uhrzeit_mez,token,richtung,setup_typ,btc_regime,volumen_faktor,funding,einstieg,stop_loss,tp1,tp2,konfidenz,status,ergebnis_usd,mae,mfe,gebuehren_okx_usd
+2026-12-14,09:00-10:30,ZEC,short,retest_nach_pdl_bruch,bear,0.16,n/v,722,733,708,700,0.63,paper,,,,1.0
+2026-12-14,09:00-10:30,LTC,short,retest_nach_pdl_bruch,bear,0.14,n/v,39.85,40.45,39.37,38.70,0.62,paper,,,,1.0
+2026-12-14,09:00-10:30,BTC,short,pullback_ema_1h,bear,0.11,0.0005%,47690,48180,47150,46700,0.60,paper,,,,1.0
