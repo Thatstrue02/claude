@@ -1,0 +1,2 @@
+datum,uhrzeit_mez,token,setup_typ,richtung,btc_regime,volumen_faktor,funding,fear_greed,einstieg,stop_loss,tp1,tp2,konfidenz_pct,crv_netto,ergebnis_usd,mae_pct,mfe_pct,gebuehren_okx_usd,status,notiz
+2026-12-15,08:10,-,-,-,bearish/kapitulation,1.9,0.003253,5,,,,,,,0,,,0,KEIN_TRADE,"Kein Setup >=70% Konfidenz / CRV>=1.8 nach Gebuehren; BTC-Retest Dez-Tief 43131; US-PPI 14:30"
