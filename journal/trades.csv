@@ -1,0 +1,5 @@
+datum,uhrzeit_mez,token,richtung,setup_typ,btc_regime,volumen_faktor,funding,einstieg,stop_loss,take_profit1,take_profit2,konfidenz,status,ergebnis_usd,mae_pct,mfe_pct,gebuehren_okx_usd,notiz
+2026-12-16,08:10,-,-,kein_trade,bearish_extreme_fear(F&G 4),-,+0.004%,-,-,-,-,-,no_trade,0,,,0,BTC auf 44k-Support; kein Setup >=70%; kein Backtest (Binance-MCP abgemeldet)
+2026-12-16,08:10,DOGE,short,breakdown_tagestief,bearish,0.24,n/a,0.04355,0.04419,0.04259,0.04163,62,watchlist,,,,,Trigger 15m<0.04365 + BTC<43850 bis 10:30
+2026-12-16,08:10,SUI,short,breakdown_tagestief,bearish,0.34,n/a,0.5255,0.5332,0.5139,0.5023,60,watchlist,,,,,Trigger 15m<0.5262 bis 10:30
+2026-12-16,08:10,BTC,short,breakdown_support,bearish,0.25,+0.004%,43850,44483,42901,41952,60,watchlist,,,,,Trigger 15m<43850 mit Volumen bis 10:30
