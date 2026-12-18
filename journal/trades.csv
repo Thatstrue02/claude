@@ -1,0 +1,5 @@
+datum,uhrzeit_mez,token,richtung,setup_typ,btc_regime,volumen_faktor_rvol,funding,konfidenz,score_5,entry,stop_loss,tp1,tp2,status,ergebnis_usd,r_multiple,mae,mfe,gebuehren_okx_usd,notiz
+2026-12-18,08:05,-,-,-,bearish,0.13-0.33,+0.004%,max 62%,-,-,-,-,-,KEIN TRADE,0,0,,,0,"F&G 6; keine Konfidenz >=70%; Backtest nicht moeglich (Binance-MCP nicht autorisiert)"
+2026-12-18,08:05,ZEC,short,breakdown_tagestief,bearish,0.13,+0.004%,62%,4,640,652,617,605,WATCH,,,,,,"Trigger 15m<641 bis 10:30 MEZ, RVOL>=1.5"
+2026-12-18,08:05,BNB,short,breakdown_tagestief,bearish,0.23,+0.004%,60%,4,430,434.7,421.5,415,WATCH,,,,,,"Trigger 15m<430.5 bis 10:30 MEZ"
+2026-12-18,08:05,SOL,short,breakdown_tagestief,bearish,0.20,+0.004%,58%,4,55.05,55.85,53.6,52.6,WATCH,,,,,,"Trigger 15m<55.14 bis 10:30 MEZ"
