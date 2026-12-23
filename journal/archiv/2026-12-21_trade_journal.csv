@@ -1,0 +1,4 @@
+datum,uhrzeit_mez,token,richtung,setup_typ,btc_regime,volumen_faktor,funding,einstieg,stop_loss,tp1,tp2,positionsgroesse_usd,konfidenz,status,mae,mfe,gebuehren_okx_usd,ergebnis_usd,notiz
+2026-12-21,08:05,ONDO,short,Pullback-Rejection Fib23.6,bear,4.1x_24h,+0.0027%_global,0.1915,0.1975,0.1818,0.1740,639,62%,paper,,,0.64,,Governance-Urteil Delaware; RSI1h 26.9 ueberverkauft
+2026-12-21,08:05,ZEC,short,Breakdown mit Volumen <650,bear,1.27x_24h,+0.0027%_global,648.5,660.5,630,612,1000,60%,paper,,,1.00,,Bull-Trap 709 abverkauft; 1h Death Cross
+2026-12-21,08:05,-,-,NO-TRADE-DAY,bear,-,-,,,,,0,-,kein_trade,,,,0,Kein Setup >=70%; Binance-Backtest nicht verfuegbar

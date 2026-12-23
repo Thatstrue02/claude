@@ -1,0 +1,2 @@
+datum,uhrzeit_mez,token,richtung,setup_typ,btc_regime,fear_greed,volumen_faktor,funding,einstieg,stop_loss,take_profit,trigger_ausgeloest,ergebnis_usd,mae,mfe,gebuehren_okx_usd,kommentar
+2026-12-17,08:05,-,-,NO TRADE,baerisch 4h / Relief-Bounce (Short-Squeeze),5,0.2-0.4,+0.006%,-,-,-,nein,0,-,-,0,"Kein Setup >=70%; Watchlist ETH/BTC/LINK Short bei Ablehnung am 4h-EMA50 bis 10:30; EZB 14:15"
