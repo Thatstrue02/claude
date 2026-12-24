@@ -9,3 +9,7 @@ datum,setup,fenster_mez,stop_atr,zeitraum,token,faelle,treffer_pct,netto_r,netto
 2026-12-23,Breakout-Volumen,15:30-17:00 Exit 22,2.0,2026-10-11..2026-12-23,5,73,49,-0.04,0.21,-0.28,
 2026-12-23,Pullback-EMA20-1h,15:30-17:00 Exit 22,1.25,2026-10-11..2026-12-23,5,38,58,0.41,0.39,0.43,20 Tage; 33 Shorts; SE nach Tagen 0.24; nur Paper
 2026-12-23,Pullback-EMA20-1h,15:30-17:00 Exit 22,2.0,2026-10-11..2026-12-23,5,38,63,0.38,0.32,0.44,nur Paper
+2026-12-24,Breakout-Volumen 1h,Signal 9/10 Uhr Exit 16,1.25,2026-01-25..2026-12-24,4,63,54,0.12,0.32,-0.08,SE nach Tagen 0.19; 35 Tage
+2026-12-24,Pullback-EMA20-1h 1h,Signal 9/10 Uhr Exit 16,1.25,2026-01-25..2026-12-24,4,100,33,-0.29,-0.34,-0.23,SE nach Tagen 0.16; 57 Tage
+2026-12-24,Breakout-Volumen 1h,Signal 16/17 Uhr Exit 22,1.25,2026-01-25..2026-12-24,4,215,44,-0.02,-0.09,0.06,SE nach Tagen 0.12; 87 Tage
+2026-12-24,Pullback-EMA20-1h 1h,Signal 16/17 Uhr Exit 22,1.25,2026-01-25..2026-12-24,4,177,41,-0.10,-0.20,-0.00,SE nach Tagen 0.12; vor 11.10. n=138 -0.22 R; ab 11.10. n=39 +0.33 R
