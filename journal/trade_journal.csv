@@ -11,5 +11,7 @@ datum,typ,token,richtung,setup,btc_regime,volumen_faktor_15m,funding_8h_pct,eins
 2026-12-22,paper,ZEC,short,Breakdown,bear,,-0.007,592,603.3,575.1,558.2,,nicht_ausgeloest,,,,,
 2026-12-23,paper,BTC,long,Breakout,erholung_im_4h_abwaertstrend,,0.010,48147,47452,49189,50231,,nicht_ausgeloest,,,,,Trigger 09:00-10:30 MEZ; Vol >=1.5x; Exit vor 14:15 wegen US-PCE; Hoch im Fenster 47477
 2026-12-23,paper,ETH,long,Breakout,erholung_im_4h_abwaertstrend,,,1549.8,1527.7,1583,1616.1,,nicht_ausgeloest,,,,,wie BTC; Hoch im Fenster 1529
-2026-12-24,paper,HYPE,long,Breakout,erholung_im_4h_abwaertstrend,,0.0067 (4h-Intervall),69.41,68.53,70.72,72.04,,offen,,,,,Trigger 09:00-10:30 MEZ; Vol >=1.5x; BTC ueber VWAP; Heiligabend
-2026-12-24,paper,XRP,long,Breakout,erholung_im_4h_abwaertstrend,,0.0093,0.7912,0.7835,0.8027,0.8142,,offen,,,,,wie HYPE
+2026-12-24,paper,HYPE,long,Breakout,erholung_im_4h_abwaertstrend,2.09,0.0067 (4h-Intervall),69.581,68.53,70.72,72.04,09:45,zeit_exit,-6.25,-0.41,-1.35,0.43,OKX-15m; Signal 09:45; Exit 69.216; Plan-Einstieg 69.41
+2026-12-24,paper,XRP,long,Breakout,erholung_im_4h_abwaertstrend,1.57,0.0093,0.7921,0.7835,0.8027,0.8142,10:15,tp1_tp2,19.64,1.81,-1.02,3.19,Binance-15m; beide Ziele in Kerze 15:45-16:00; Plan-Einstieg 0.7912
+2026-12-25,paper,ZEC,long,Breakout,erholung_im_4h_abwaertstrend,,0.0118,824.5,803.24,856.39,888.28,,offen,,,,,Trigger 09:15-10:30 MEZ; Vol >=1.5x; BTC ueber VWAP; Optionsverfall 09:00; Einsatz 747 USD
+2026-12-25,paper,XRP,long,Breakout,erholung_im_4h_abwaertstrend,,0.0090,0.8204,0.8113,0.8340,0.8476,,offen,,,,,wie ZEC; Einsatz 1000 USD

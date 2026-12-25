@@ -1,0 +1,169 @@
+//@version=6
+indicator("MB12", overlay=false)
+tz="Europe/Berlin"
+bv=ta.vwap(hlc3)
+up4=request.security(syminfo.tickerid,"240",close>ta.ema(close,50))
+nd=ta.change(time("D"))!=0
+h=hour(time,tz)
+d=dayofweek(time,tz)
+wd=d!=dayofweek.saturday and d!=dayofweek.sunday
+s=up4?1:-1
+reg=(close-bv)*s>0
+dkey=year(time,tz)*10000+month(time,tz)*100+dayofmonth(time,tz)
+q5(simple string t)=>request.security("BINANCE:"+t+"USDT","60",[open,high,low,close,volume])
+sg(float O,float H,float L,float C,float V)=>
+    var float dh=na
+    var float dl=na
+    var int done=0
+    if nd
+        dh:=na
+        dl:=na
+    pc=C[1]
+    a=ta.rma(math.max(H,nz(pc,C))-math.min(L,nz(pc,C)),14)
+    rv=V/ta.sma(V,20)[1]
+    brk=s>0?(not na(dh) and C>dh):(not na(dl) and C<dl)
+    ok=bar_index>250 and wd and (h==8 or h==9) and done!=dkey and reg and rv>=1.5 and brk
+    if ok
+        done:=dkey
+    dh:=na(dh)?H:math.max(dh,H)
+    dl:=na(dl)?L:math.min(dl,L)
+    [ok,1.25*a]
+sim(bool g,float r0,float O,float H,float L,float C,float t1,float t2)=>
+    var bool act=false
+    var float E=na
+    var float sl=na
+    var float q=1.0
+    var float p=0.0
+    var int di=1
+    var float R=na
+    float res=na
+    if g[1]
+        act:=true
+        E:=O
+        di:=s[1]
+        R:=r0[1]
+        sl:=E-di*R
+        q:=1.0
+        p:=0.0
+    if act
+        a=di>0?L:H
+        f=di>0?H:L
+        if (a-sl)*di<=0
+            p+=q*(sl-E)*di
+            act:=false
+        else
+            if q==1.0 and (f-E)*di>=t1*R
+                p+=0.5*t1*R
+                q:=0.5
+                sl:=E
+            if q==0.5 and (f-E)*di>=t2*R
+                p+=0.5*t2*R
+                act:=false
+            else if h==15
+                p+=q*(C-E)*di
+                act:=false
+        if not act
+            res:=(p-0.001*E)/R
+    res
+tok(float O,float H,float L,float C,float V)=>
+    [g,r]=sg(O,H,L,C,V)
+    a=sim(g,r,O,H,L,C,1.5,3.0)
+    b=sim(g,r,O,H,L,C,1.0,2.0)
+    c=sim(g,r,O,H,L,C,1.5,1.5)
+    e=sim(g,r,O,H,L,C,99,99)
+    [a,b,c,e]
+[o1,h1,l1,c1,v1]=q5("ETH")
+[o2,h2,l2,c2,v2]=q5("XRP")
+[o3,h3,l3,c3,v3]=q5("SOL")
+[o4,h4,l4,c4,v4]=q5("BNB")
+[o5,h5,l5,c5,v5]=q5("DOGE")
+[o6,h6,l6,c6,v6]=q5("ADA")
+[o7,h7,l7,c7,v7]=q5("LINK")
+[o8,h8,l8,c8,v8]=q5("ZEC")
+[o9,h9,l9,c9,v9]=q5("LTC")
+[o10,h10,l10,c10,v10]=q5("SUI")
+[o11,h11,l11,c11,v11]=q5("NEAR")
+[a0,b0,x0,e0]=tok(open,high,low,close,volume)
+[a1,b1,x1,e1]=tok(o1,h1,l1,c1,v1)
+[a2,b2,x2,e2]=tok(o2,h2,l2,c2,v2)
+[a3,b3,x3,e3]=tok(o3,h3,l3,c3,v3)
+[a4,b4,x4,e4]=tok(o4,h4,l4,c4,v4)
+[a5,b5,x5,e5]=tok(o5,h5,l5,c5,v5)
+[a6,b6,x6,e6]=tok(o6,h6,l6,c6,v6)
+[a7,b7,x7,e7]=tok(o7,h7,l7,c7,v7)
+[a8,b8,x8,e8]=tok(o8,h8,l8,c8,v8)
+[a9,b9,x9,e9]=tok(o9,h9,l9,c9,v9)
+[a10,b10,x10,e10]=tok(o10,h10,l10,c10,v10)
+[a11,b11,x11,e11]=tok(o11,h11,l11,c11,v11)
+P=time<timestamp("UTC",2026,1,25,0,0)?0:time<timestamp("UTC",2026,7,12,0,0)?1:2
+add(array<float> r,array<float> S,array<float> K)=>
+    float ds=0.0
+    float dn=0.0
+    for x in r
+        if not na(x)
+            ds+=x
+            dn+=1
+            S.set(P,S.get(P)+x)
+            S.set(3+P,S.get(3+P)+1)
+            if x>0
+                S.set(6,S.get(6)+1)
+    [ds,dn]
+clus(float ds,float dn,array<float> S)=>
+    var float x=0.0
+    var float n=0.0
+    var int last=0
+    if dkey!=last
+        S.set(7,S.get(7)+x*x)
+        S.set(8,S.get(8)+x*n)
+        S.set(9,S.get(9)+n*n)
+        if n>0
+            S.set(10,S.get(10)+1)
+        x:=0.0
+        n:=0.0
+        last:=dkey
+    x+=ds
+    n+=dn
+    0
+var A=array.new_float(11,0.0)
+var B=array.new_float(11,0.0)
+var X=array.new_float(11,0.0)
+var Z=array.new_float(11,0.0)
+[da,na1]=add(array.from(a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10,a11),A,A)
+[db,nb1]=add(array.from(b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,b10,b11),B,B)
+[dx,nx1]=add(array.from(x0,x1,x2,x3,x4,x5,x6,x7,x8,x9,x10,x11),X,X)
+[dz,nz1]=add(array.from(e0,e1,e2,e3,e4,e5,e6,e7,e8,e9,e10,e11),Z,Z)
+clus(da,na1,A)
+clus(db,nb1,B)
+clus(dx,nx1,X)
+clus(dz,nz1,Z)
+plot(A.get(0),"A S0")
+plot(A.get(1),"A S1")
+plot(A.get(2),"A S2")
+plot(A.get(3),"A n0")
+plot(A.get(4),"A n1")
+plot(A.get(5),"A n2")
+plot(A.get(6),"A win")
+plot(A.get(7),"A SS")
+plot(A.get(8),"A SN")
+plot(A.get(9),"A NN")
+plot(A.get(10),"A days")
+plot(B.get(0),"B S0")
+plot(B.get(1),"B S1")
+plot(B.get(2),"B S2")
+plot(B.get(6),"B win")
+plot(B.get(7),"B SS")
+plot(B.get(8),"B SN")
+plot(X.get(0),"C S0")
+plot(X.get(1),"C S1")
+plot(X.get(2),"C S2")
+plot(X.get(6),"C win")
+plot(X.get(7),"C SS")
+plot(X.get(8),"C SN")
+plot(Z.get(0),"D S0")
+plot(Z.get(1),"D S1")
+plot(Z.get(2),"D S2")
+plot(Z.get(6),"D win")
+plot(Z.get(7),"D SS")
+plot(Z.get(8),"D SN")
+var int ft=time
+plot(ft/1000,"first")

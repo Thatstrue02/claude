@@ -13,3 +13,7 @@ datum,setup,fenster_mez,stop_atr,zeitraum,token,faelle,treffer_pct,netto_r,netto
 2026-12-24,Pullback-EMA20-1h 1h,Signal 9/10 Uhr Exit 16,1.25,2026-01-25..2026-12-24,4,100,33,-0.29,-0.34,-0.23,SE nach Tagen 0.16; 57 Tage
 2026-12-24,Breakout-Volumen 1h,Signal 16/17 Uhr Exit 22,1.25,2026-01-25..2026-12-24,4,215,44,-0.02,-0.09,0.06,SE nach Tagen 0.12; 87 Tage
 2026-12-24,Pullback-EMA20-1h 1h,Signal 16/17 Uhr Exit 22,1.25,2026-01-25..2026-12-24,4,177,41,-0.10,-0.20,-0.00,SE nach Tagen 0.12; vor 11.10. n=138 -0.22 R; ab 11.10. n=39 +0.33 R
+2026-12-25,Breakout-Volumen 1h TP 1.5R/3R,Signal 9/10 Uhr Exit 16,1.25,2025-01-01..2026-12-24,12,470,49,0.004,0.25,-0.09,SE nach Tagen 0.087; 2025 -0.06 (n=281); H1=25.01.-11.07.2026 n=105; H2=ab 12.07. n=84; 138 Tage; tools/backtest_breakout_12.pine
+2026-12-25,Breakout-Volumen 1h TP 1R/2R,Signal 9/10 Uhr Exit 16,1.25,2025-01-01..2026-12-24,12,470,56,0.051,0.26,-0.13,SE nach Tagen 0.085; 2025 +0.03 (n=281); H1=25.01.-11.07.2026 n=105; H2=ab 12.07. n=84; 138 Tage; tools/backtest_breakout_12.pine
+2026-12-25,Breakout-Volumen 1h alles bei 1.5R,Signal 9/10 Uhr Exit 16,1.25,2025-01-01..2026-12-24,12,470,49,0.062,0.26,-0.1,SE nach Tagen 0.093; 2025 +0.04 (n=281); H1=25.01.-11.07.2026 n=105; H2=ab 12.07. n=84; 138 Tage; tools/backtest_breakout_12.pine
+2026-12-25,Breakout-Volumen 1h nur Stop und Exit 16,Signal 9/10 Uhr Exit 16,1.25,2025-01-01..2026-12-24,12,470,44,-0.051,0.2,-0.09,SE nach Tagen 0.083; 2025 -0.13 (n=281); H1=25.01.-11.07.2026 n=105; H2=ab 12.07. n=84; 138 Tage; tools/backtest_breakout_12.pine
