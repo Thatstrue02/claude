@@ -15,5 +15,7 @@ datum,typ,token,richtung,setup,btc_regime,volumen_faktor_15m,funding_8h_pct,eins
 2026-12-24,paper,XRP,long,Breakout,erholung_im_4h_abwaertstrend,1.57,0.0093,0.7921,0.7835,0.8027,0.8142,10:15,tp1_tp2,19.64,1.81,-1.02,3.19,Binance-15m; beide Ziele in Kerze 15:45-16:00; Plan-Einstieg 0.7912
 2026-12-25,paper,ZEC,long,Breakout,erholung_im_4h_abwaertstrend,,0.0118,824.5,803.24,856.39,888.28,,nicht_ausgeloest,,,,,Trigger 09:15-10:30 MEZ; Vol >=1.5x; BTC ueber VWAP; Optionsverfall 09:00; Einsatz 747 USD; kein 15m-Schluss ueber 824.5 bis 10:30
 2026-12-25,paper,XRP,long,Breakout,erholung_im_4h_abwaertstrend,0.84,0.0090,0.8204,0.8113,0.8340,0.8476,,volumenfilter_verfehlt,,,,,wie ZEC; Einsatz 1000 USD; ohne Filter -7.95 USD
-2026-12-28,paper,NEAR,short,Breakdown,unter_vwap_ueber_ema50_4h,,0.0023,2.108,2.147,2.050,1.991,,offen,,,,,Trigger 09:00-10:30 MEZ; Vol >=1.5x; BTC unter 48101; Einsatz 1000 USD; Mt.-Gox-Transfer
-2026-12-28,paper,SUI,short,Breakdown,unter_vwap_ueber_ema50_4h,,-0.0013,0.5512,0.5582,0.5407,0.5302,,offen,,,,,wie NEAR
+2026-12-28,paper,NEAR,short,Breakdown,unter_vwap_ueber_ema50_4h,0.51,0.0023,2.108,2.147,2.050,1.991,,volumenfilter_verfehlt,,,,,Kurs schon vor 09:00 unter Trigger; groesster Vol-Faktor im Fenster 0.51; ohne Filter ca. -21 USD
+2026-12-28,paper,SUI,short,Breakdown,unter_vwap_ueber_ema50_4h,1.16,-0.0013,0.5512,0.5582,0.5407,0.5302,,volumenfilter_verfehlt,,,,,Kurs schon vor 09:00 unter Trigger; groesster Vol-Faktor im Fenster 1.16; ohne Filter ca. -7 USD
+2026-12-29,paper,ZEC,long,Breakout,seitwaerts_ueber_ema50_4h,,0.0092,832.4,818.8,852.8,873.2,,offen,,,,,Trigger 09:00-10:30 MEZ; Vol >=1.5x; BTC ueber VWAP; Einsatz 1000 USD
+2026-12-29,paper,PUMP,long,Breakout,seitwaerts_ueber_ema50_4h,,0.0069 (4h-Intervall),0.003575,0.003484,0.003712,0.003849,,offen,,,,,wie ZEC; Einsatz 755 USD

@@ -1,0 +1,6 @@
+datum,setup,zeitraum,token,wochen,positionen,treffer_pct,netto_pct_je_woche,se_pct,2021_2023,2024_2025,2026,notiz
+2026-12-29,Top3 7T-Rendite Long 7 Tage,2021-01..2026-12-27,12,313,939,48,1.84,0.79,2.34,2.51,-1.01,Wechsel Sonntag 24:00 UTC; 0.10 % Kosten; ohne Stop; ohne Funding; Token-Auswahl aus heutiger Sicht
+2026-12-29,Top3 7T-Rendite Long nur BTC ueber EMA50-1D,2021-01..2026-12-27,12,162,486,51,4.30,1.22,6.59,2.83,-0.30,2026 nur 20 Wochen
+2026-12-29,Alle 12 gleichgewichtet,2021-01..2026-12-27,12,313,3632,46,1.30,0.62,1.99,1.20,-0.58,Vergleichsmassstab
+2026-12-29,Top3 minus alle 12,2021-01..2026-12-27,12,313,,,0.54,0.44,0.34,1.31,-0.43,Mehrertrag statistisch nicht gesichert
+2026-12-29,Schwaechste 3 Short nur BTC unter EMA50-1D,2021-01..2026-12-27,12,151,453,55,-0.16,0.98,0.62,-1.92,0.26,
