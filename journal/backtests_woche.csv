@@ -4,3 +4,6 @@ datum,setup,zeitraum,token,wochen,positionen,treffer_pct,netto_pct_je_woche,se_p
 2026-12-29,Alle 12 gleichgewichtet,2021-01..2026-12-27,12,313,3632,46,1.30,0.62,1.99,1.20,-0.58,Vergleichsmassstab
 2026-12-29,Top3 minus alle 12,2021-01..2026-12-27,12,313,,,0.54,0.44,0.34,1.31,-0.43,Mehrertrag statistisch nicht gesichert
 2026-12-29,Schwaechste 3 Short nur BTC unter EMA50-1D,2021-01..2026-12-27,12,151,453,55,-0.16,0.98,0.62,-1.92,0.26,
+2026-12-30,Top3 7T-Rendite Long nur BTC ueber EMA50-1D Stop 1.5 ATR-1D,2021-01..2026-12-27,12,162,486,43,2.55,1.17,4.15,1.43,-0.35,43 % ausgestoppt; 0.10 % Kosten; tools/backtest_weekly_momentum_stop.pine
+2026-12-30,Top3 7T-Rendite Long nur BTC ueber EMA50-1D Stop 3 ATR-1D,2021-01..2026-12-27,12,162,486,50,3.81,1.23,6.02,2.3,-0.29,12 % ausgestoppt; 0.10 % Kosten; tools/backtest_weekly_momentum_stop.pine
+2026-12-30,Top3 7T-Rendite Long nur BTC ueber EMA50-1D Stop 1.5 ATR-1D und 2 % Risiko je Position,2021-01..2026-12-27,12,162,486,43,0.44,0.21,0.75,0.24,-0.16,Prozent von 1000 USD je Position; schlechteste Woche -2.0; 0.10 % Kosten; tools/backtest_weekly_momentum_stop.pine
