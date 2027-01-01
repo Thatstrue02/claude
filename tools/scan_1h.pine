@@ -1,0 +1,50 @@
+//@version=6
+indicator("S")
+f()=>
+    [m,sg,hh]=ta.macd(close,12,26,9)
+    e50=ta.ema(close,50)
+    e200=ta.ema(close,200)
+    gc=ta.barssince(ta.crossover(e50,e200))
+    nd=timeframe.change("D")
+    var float dh=na
+    var float dl=na
+    var float ph=na
+    var float pl=na
+    if nd
+        ph:=dh
+        pl:=dl
+        dh:=high
+        dl:=low
+    else
+        dh:=math.max(dh,high)
+        dl:=math.min(dl,low)
+    array.from(close,close/close[24]*100-100,ta.ema(close,20),e50,e200,ta.ema(close,800),ta.rsi(close,14),hh/close*10000,ta.atr(14),ta.vwap(hlc3),dh,dl,ph,pl,nz(gc,999),math.sum(volume*close,24)/1e6,volume/ta.sma(volume,20))
+i=bar_index%17
+g(simple string t)=>
+    a=request.security("BINANCE:"+t+"USDT","60",f(),ignore_invalid_symbol=true)
+    na(a)?na:a.get(i)
+plot(i,"i")
+plot(g("BTC"),"BTC")
+plot(g("ETH"),"ETH")
+plot(g("SOL"),"SOL")
+plot(g("XRP"),"XRP")
+plot(g("BNB"),"BNB")
+plot(g("DOGE"),"DOGE")
+plot(g("ZEC"),"ZEC")
+plot(g("NEAR"),"NEAR")
+plot(g("STRK"),"STRK")
+plot(g("HYPE"),"HYPE")
+plot(g("PUMP"),"PUMP")
+plot(g("WLD"),"WLD")
+plot(g("SUI"),"SUI")
+plot(g("ADA"),"ADA")
+plot(g("LINK"),"LINK")
+plot(g("AAVE"),"AAVE")
+plot(g("LTC"),"LTC")
+plot(g("AVAX"),"AVAX")
+plot(g("ENA"),"ENA")
+plot(g("ONDO"),"ONDO")
+plot(g("TAO"),"TAO")
+plot(g("UNI"),"UNI")
+plot(g("BCH"),"BCH")
+plot(g("DASH"),"DASH")
